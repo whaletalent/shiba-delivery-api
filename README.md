@@ -1,19 +1,9 @@
-# README
+# Shiba Delivery API (archived)
 
-* Ruby version
-> 2.5.5
+This Rails 5.2 API was the back end of the 2019 Shiba Delivery MVP.
 
-* Gems install
-> bundle install
+**It has been replaced.** Shiba Delivery was rebuilt in 2026 as a TypeScript monorepo (Hono + Drizzle API, React + TanStack web app) in **[whaletalent/shiba-delivery](https://github.com/whaletalent/shiba-delivery)**.
 
-* Database creation
-> rails db:migrate
+▶ Live demo: https://whaletalent.github.io/shiba-delivery/
 
-* Database initialization
-> rails db:seed
-
-* run server
-> rails s
-
-* Heroku Client Demo:
-[https://shiba-delivery-client.herokuapp.com/](https://shiba-delivery-client.herokuapp.com/)
+This repository is kept read-only for history.
